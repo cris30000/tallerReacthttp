@@ -1,0 +1,57 @@
+/* src/pages/DetalleComponent.module.css */
+
+.container {
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #f4f4f4;
+
+  padding: 30px;
+}
+
+.card {
+
+  width: 700px;
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.back {
+
+  text-decoration: none;
+
+  color: #ff6b00;
+
+  font-weight: bold;
+}
+
+.title {
+
+  margin: 20px 0;
+}
+
+.image {
+
+  width: 100%;
+
+  border-radius: 12px;
+
+  margin-bottom: 20px;
+}
+
+.instructions {
+
+  margin: 20px 0;
+
+  line-height: 1.7;
+}

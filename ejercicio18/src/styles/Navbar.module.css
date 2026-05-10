@@ -1,0 +1,21 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #6f61eb;
+  color: white;
+}
+
+.links {
+  display: flex;
+  gap: 15px;
+}
+
+.links a {
+  color: rgb(81, 255, 131);
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

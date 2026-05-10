@@ -1,0 +1,84 @@
+.container {
+
+  min-height: 100vh;
+
+  background: #bf74ee;
+
+  padding: 30px;
+
+  color: white;
+}
+
+.title {
+
+  text-align: center;
+
+  font-size: 50px;
+
+  margin-bottom: 30px;
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(200px, 1fr));
+
+  gap: 20px;
+}
+
+.card {
+
+  background: #3c3e44;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  text-align: center;
+
+  transition: 0.3s;
+}
+
+.card:hover {
+
+  transform: scale(1.05);
+}
+
+.section {
+
+  margin-top: 40px;
+
+  text-align: center;
+}
+
+.characters {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(150px, 1fr));
+
+  gap: 15px;
+
+  margin-top: 20px;
+}
+
+.characterCard {
+
+  background: #444;
+
+  padding: 10px;
+
+  border-radius: 10px;
+}
+
+.image {
+
+  width: 100%;
+
+  border-radius: 10px;
+}

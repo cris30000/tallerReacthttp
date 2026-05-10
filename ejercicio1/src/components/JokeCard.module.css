@@ -1,0 +1,48 @@
+/* src/components/JokeCard.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background-color: #86b5ee;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 500px;
+  text-align: center;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.joke {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.button {
+  background-color: #3f5bf9;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #7df019;
+}

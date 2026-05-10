@@ -1,0 +1,121 @@
+.container {
+
+  padding: 40px;
+
+  background-color: #c979ee;
+}
+.searchBox {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 30px;
+}
+
+.input {
+
+  flex: 1;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  border: none;
+
+  font-size: 16px;
+}
+.button {
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  background-color: #97ce4c;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.button:hover {
+
+  transform: scale(1.05);
+}
+
+.error {
+
+  color: #ff6b6b;
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  font-size: 18px;
+}
+.title {
+
+  color: white;
+
+  text-align: center;
+
+  margin-bottom: 30px;
+
+  font-size: 45px;
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+.characterCard:hover {
+
+  transform: scale(1.03);
+}
+.card {
+
+  background-color: #3c3e44;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  transition: 0.3s;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+
+  transform: scale(1.03);
+}
+
+.image {
+
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+}
+
+.name {
+
+  color: white;
+
+  padding: 15px;
+
+  font-size: 22px;
+}

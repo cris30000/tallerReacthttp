@@ -1,0 +1,15 @@
+.filters {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+select {
+  padding: 6px;
+  border-radius: 6px;
+}

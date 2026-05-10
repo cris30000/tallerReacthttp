@@ -1,0 +1,13 @@
+.card {
+  border: 1px solid #7d6ff9;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  background: rgb(194, 130, 250);
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}

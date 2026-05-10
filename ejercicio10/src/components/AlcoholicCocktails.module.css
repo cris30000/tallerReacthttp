@@ -1,0 +1,95 @@
+/* src/components/AlcoholicCocktails.module.css */
+
+.container {
+
+  min-height: 100vh;
+
+  background-color: #c89ff4;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+
+.card {
+
+  width: 1100px;
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.title {
+
+  text-align: center;
+
+  font-size: 50px;
+
+  margin-bottom: 25px;
+}
+
+.select {
+
+  width: 100%;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ccc;
+
+  margin-bottom: 30px;
+
+  font-size: 16px;
+}
+
+.results {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(220px, 1fr));
+
+  gap: 20px;
+}
+
+.cocktailCard {
+
+  background-color: #fafafa;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  transition: 0.3s;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.cocktailCard:hover {
+
+  transform: scale(1.03);
+}
+
+.image {
+
+  width: 100%;
+
+  border-radius: 12px;
+
+  margin-bottom: 10px;
+}
+
+.name {
+
+  color: #555;
+}

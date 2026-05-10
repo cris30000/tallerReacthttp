@@ -1,0 +1,9 @@
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+.container img {
+  border-radius: 15px;
+  margin: 20px 0;
+}

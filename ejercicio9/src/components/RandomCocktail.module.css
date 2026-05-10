@@ -1,0 +1,101 @@
+/* src/components/RandomCocktail.module.css */
+
+.container {
+
+  min-height: 100vh;
+
+  background-color: #a7aff0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+
+.card {
+
+  width: 700px;
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.title {
+
+  font-size: 50px;
+
+  margin-bottom: 25px;
+}
+
+.button {
+
+  border: none;
+
+  padding: 14px 24px;
+
+  background-color: #3af53d;
+
+  color: white;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: 0.3s;
+
+  margin-bottom: 30px;
+}
+
+.button:hover {
+
+  background-color: #6dea86;
+}
+
+.drinkCard {
+
+  background-color: #fafafa;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  border-left: 5px solid #6767e8;
+}
+
+.image {
+
+  width: 100%;
+
+  border-radius: 12px;
+
+  margin-bottom: 20px;
+}
+
+.name {
+
+  margin-bottom: 15px;
+}
+
+.category {
+
+  margin-bottom: 15px;
+
+  color: #555;
+}
+
+.instructions {
+
+  line-height: 1.7;
+
+  color: #444;
+}
