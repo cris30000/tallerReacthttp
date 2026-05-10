@@ -1,3 +1,5 @@
+//Ejercicio
+
 import styles from "../styles/Filters.module.css";
 
 const Filters = ({ status, gender, setStatus, setGender }) => {
